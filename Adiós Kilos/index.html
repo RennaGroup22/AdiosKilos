@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-s/cale=1.0">
+    <title>Adiós Kilos - Método Revolucionario de Pérdida de Peso</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #1F2937;
+            background-color: #FFFFFF;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #F9FAFB 0%, #FFFFFF 100%);
+            padding: 80px 0 60px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            color: #1F2937;
+            margin-bottom: 20px;
+            line-height: 1.1;
+        }
+
+        .hero .subtitle {
+            font-size: 1.25rem;
+            color: #6B7280;
+            margin-bottom: 40px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 400;
+        }
+
+        .video-container {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            position: relative;
+            padding-top: 56.25%; /* 16:9 aspect ratio */
+        }
+
+        .video-container video {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            object-fit: cover;
+        }
+
+        .cta-primary {
+            display: inline-block;
+            background: #2563EB;
+            color: white;
+            padding: 18px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-primary:hover {
+            background: #1D4ED8;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 35px rgba(37, 99, 235, 0.4);
+        }
+
+        /* Section Styles */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 60px;
+            color: #1F2937;
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: #6B7280;
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 50px;
+        }
+
+        /* Problems Section */
+        .problems {
+            background-color: #F9FAFB;
+        }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .problem-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            border: 1px solid #E5E7EB;
+        }
+
+        .problem-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .problem-card i {
+            font-size: 3rem;
+            color: #EF4444;
+            margin-bottom: 20px;
+        }
+
+        .problem-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #1F2937;
+        }
+
+        .problem-card p {
+            color: #6B7280;
+            line-height: 1.6;
+        }
+
+        /* Solution Section */
+        .solution {
+            text-align: center;
+        }
+
+        .solution-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .solution p {
+            font-size: 1.125rem;
+            color: #4B5563;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            background-color: #F9FAFB;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 16px;
+            text-align: center;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            border: 1px solid #E5E7EB;
+        }
+
+        .benefit-card i {
+            font-size: 3rem;
+            color: #10B981;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #1F2937;
+        }
+
+        .benefit-card p {
+            color: #6B7280;
+            line-height: 1.6;
+        }
+
+        /* Carousel Section */
+        .carousel {
+            background-color: #F9FAFB;
+        }
+        
+        .carousel-container {
+            overflow: hidden;
+            max-width: 900px;
+            margin: 0 auto;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            position: relative;
+        }
+
+        .carousel-track {
+            display: flex;
+            width: fit-content;
+            animation: slide 60s infinite linear;
+        }
+        
+        .carousel-track img {
+            width: 736px;
+            height: 736px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        @keyframes slide {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .carousel-track:hover {
+            animation-play-state: paused;
+        }
+        
+        /* Product Section */
+        .product {
+            background: linear-gradient(135deg, #2563EB 0%, #1D4ED8 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .product .section-title {
+            color: white;
+        }
+
+        .product-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .feature-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px;
+            border-radius: 16px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .feature-card i {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #60A5FA;
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        /* Pricing Section */
+        .pricing {
+            text-align: center;
+            background-color: #F9FAFB;
+        }
+
+        .price-card {
+            max-width: 500px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+            border: 2px solid #2563EB;
+        }
+
+        .price {
+            font-size: 4rem;
+            font-weight: 800;
+            color: #2563EB;
+            margin-bottom: 10px;
+        }
+
+        .price-description {
+            color: #6B7280;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .guarantee {
+            background: #F0FDF4;
+            padding: 25px;
+            border-radius: 12px;
+            margin: 30px 0;
+            border: 1px solid #10B981;
+        }
+
+        .guarantee-icon {
+            width: 60px;
+            height: 60px;
+            background: #10B981;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            color: white;
+            font-size: 1.5rem;
+        }
+
+        .guarantee h4 {
+            font-weight: 600;
+            color: #065F46;
+            margin-bottom: 10px;
+        }
+
+        .guarantee p {
+            color: #047857;
+            font-size: 0.95rem;
+        }
+
+        /* FAQ Section */
+        .faq-item {
+            background: white;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            border: 1px solid #E5E7EB;
+        }
+
+        .faq-question {
+            padding: 25px;
+            background: #F9FAFB;
+            cursor: pointer;
+            font-weight: 600;
+            color: #1F2937;
+            transition: background 0.3s ease;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question:hover {
+            background: #F3F4F6;
+        }
+
+        .faq-question i {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-question.active i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            padding: 25px;
+            display: none;
+            color: #4B5563;
+            line-height: 1.7;
+        }
+
+        .faq-answer.active {
+            display: block;
+        }
+
+        /* Final CTA Section */
+        .final-cta {
+            background: linear-gradient(135deg, #1F2937 0%, #111827 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .final-cta .section-title {
+            color: white;
+        }
+
+        .final-cta p {
+            font-size: 1.125rem;
+            color: #D1D5DB;
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .cta-secondary {
+            display: inline-block;
+            background: #10B981;
+            color: white;
+            padding: 20px 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(16, 185, 129, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-secondary:hover {
+            background: #059669;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 35px rgba(16, 185, 129, 0.4);
+        }
+
+        .final-details {
+            margin-top: 30px;
+            color: #9CA3AF;
+            font-size: 0.95rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .video-container {
+                padding-top: 56.25%;
+                max-width: 90%;
+            }
+
+            .problems-grid,
+            .benefits-grid,
+            .product-features {
+                grid-template-columns: 1fr;
+            }
+
+            .price {
+                font-size: 3rem;
+            }
+
+            .carousel-track img {
+                width: 90%;
+                height: auto;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in-up {
+            animation: fadeInUp 0.6s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <section class="hero">
+        <div class="container">
+            <h1 class="fade-in-up">Adiós Kilos</h1>
+            <p class="subtitle fade-in-up">Despídete de los kilos de más y recupera la confianza en tu cuerpo en solo 30 días.</p>
+            
+            <div class="video-container fade-in-up">
+                <video width="100%" height="100%" controls autoplay muted playsinline loop>
+                    <source src="videos/vsl.mp4" type="video/mp4">
+                    Tu navegador no soporta video en HTML5.
+                </video>
+            </div>
+            
+            <a href="https://pay.hotmart.com/A97648113X?off=5t3hrq3l&checkoutMode=10" class="cta-primary fade-in-up">
+                <i class="fas fa-play"></i> Quiero Empezar mi Transformación Hoy
+            </a>
+        </div>
+    </section>
+
+    <section class="section problems">
+        <div class="container">
+            <h2 class="section-title">¿Te Sientes Identificada Con Esto?</h2>
+            <div class="problems-grid">
+                <div class="problem-card">
+                    <i class="fas fa-heart-broken"></i>
+                    <h3>Baja Autoestima</h3>
+                    <p>Te miras al espejo y no reconoces a la mujer fuerte que solías ser. Has perdido la confianza en ti misma.</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Falta de Tiempo</h3>
+                    <p>Entre el trabajo, los hijos y las responsabilidades, no tienes tiempo para dietas complicadas.</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fas fa-ban"></i>
+                    <h3>Dietas Restrictivas</h3>
+                    <p>Estás cansada de dietas que te prohíben todo lo que te gusta comer y te hacen sentir miserable.</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fas fa-battery-empty"></i>
+                    <h3>Sin Energía</h3>
+                    <p>Te sientes agotada constantemente, sin energía para disfrutar de la vida como antes.</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fas fa-brain"></i>
+                    <h3>Ansiedad Alimentaria</h3>
+                    <p>Comes por ansiedad y después te sientes culpable, creando un ciclo destructivo sin fin.</p>
+                </div>
+                <div class="problem-card">
+                    <i class="fas fa-euro-sign"></i>
+                    <h3>Presupuesto Limitado</h3>
+                    <p>Los alimentos "saludables" son caros y no se ajustan a tu presupuesto familiar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section solution">
+        <div class="container">
+            <h2 class="section-title">La Solución Que Cambiará Tu Vida</h2>
+            <div class="solution-content">
+                <p>Adiós Kilos es el método revolucionario que te permite transformar tu cuerpo usando ingredientes económicos que ya tienes en casa. Sin restricciones extremas, sin pasar hambre, sin complicaciones.</p>
+                <p>Diseñado específicamente para mujeres como tú: madres ocupadas, mujeres trabajadoras, que quieren cuidarse sin renunciar a su vida social y familiar.</p>
+                <a href="https://pay.hotmart.com/A97648113X?off=5t3hrq3l&checkoutMode=10" class="cta-primary">
+                    <i class="fas fa-star"></i> Sí, Quiero Perder Peso sin Complicaciones
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section benefits">
+        <div class="container">
+            <h2 class="section-title">Los Resultados Que Conseguirás</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Más Energía</h3>
+                    <p>Despierta cada mañana con energía renovada para enfrentar tu día con vitalidad y entusiasmo.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-heart"></i>
+                    <h3>Autoestima Elevada</h3>
+                    <p>Recupera la confianza en ti misma y vuelve a sentirte hermosa, poderosa y segura.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Piel Radiante</h3>
+                    <p>Nota cómo tu piel se vuelve más luminosa y saludable desde adentro hacia afuera.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Mejor Circulación</h3>
+                    <p>Siente cómo mejora tu circulación sanguínea y reduces la sensación de piernas pesadas.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-smile"></i>
+                    <h3>Bienestar Mental</h3>
+                    <p>Reduce la ansiedad alimentaria y desarrolla una relación saludable con la comida.</p>
+                </div>
+                <div class="benefit-card">
+                    <i class="fas fa-piggy-bank"></i>
+                    <h3>Ahorro de Dinero</h3>
+                    <p>Usa ingredientes económicos que ya tienes en casa, sin gastos extras innecesarios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section carousel">
+        <div class="container">
+            <h2 class="section-title">Resultados Reales</h2>
+            <div class="carousel-container">
+                <div class="carousel-track">
+                    <img src="images/1000005821.png" alt="Resultado 1">
+                    <img src="images/1000005822.png" alt="Resultado 2">
+                    <img src="images/1000005824.png" alt="Resultado 3">
+                    <img src="images/1000005825.png" alt="Resultado 4">
+                    <img src="images/1000005826.png" alt="Resultado 5">
+                    <img src="images/1000005828.png" alt="Resultado 6">
+                    <img src="images/1000005830.png" alt="Resultado 7">
+                    <img src="images/1000005831.png" alt="Resultado 8">
+                    <img src="images/1000005832.png" alt="Resultado 9">
+                    <img src="images/1000005834.png" alt="Resultado 10">
+                    <img src="images/1000005835.png" alt="Resultado 11">
+                    <img src="images/1000005836.png" alt="Resultado 12">
+                    <img src="images/1000005837.png" alt="Resultado 13">
+                    <img src="images/1000005838.png" alt="Resultado 14">
+                    <img src="images/1000005839.png" alt="Resultado 15">
+                    <img src="images/1000005821.png" alt="Resultado 1">
+                    <img src="images/1000005822.png" alt="Resultado 2">
+                    <img src="images/1000005824.png" alt="Resultado 3">
+                    <img src="images/1000005825.png" alt="Resultado 4">
+                    <img src="images/1000005826.png" alt="Resultado 5">
+                    <img src="images/1000005828.png" alt="Resultado 6">
+                    <img src="images/1000005830.png" alt="Resultado 7">
+                    <img src="images/1000005831.png" alt="Resultado 8">
+                    <img src="images/1000005832.png" alt="Resultado 9">
+                    <img src="images/1000005834.png" alt="Resultado 10">
+                    <img src="images/1000005835.png" alt="Resultado 11">
+                    <img src="images/1000005836.png" alt="Resultado 12">
+                    <img src="images/1000005837.png" alt="Resultado 13">
+                    <img src="images/1000005838.png" alt="Resultado 14">
+                    <img src="images/1000005839.png" alt="Resultado 15">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section product">
+        <div class="container">
+            <h2 class="section-title">¿Qué Incluye Adiós Kilos?</h2>
+            <div class="product-features">
+                <div class="feature-card">
+                    <i class="fas fa-book"></i>
+                    <h3>Plan de Alimentación Completo</h3>
+                    <p>Guía paso a paso con menús semanales usando ingredientes económicos y fáciles de encontrar.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-utensils"></i>
+                    <h3>100 Recetas Deliciosas</h3>
+                    <p>Recetas para desayuno, almuerzo y cena que te harán olvidar que estás en un proceso de transformación.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-users"></i>
+                    <h3>Soporte Especializado</h3>
+                    <p>Acceso a nuestro equipo de apoyo para resolver todas tus dudas durante tu transformación.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>Acceso Digital Inmediato</h3>
+                    <p>Descarga instantánea en tu móvil, tablet o ordenador. Lleva tu método contigo a todas partes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section pricing">
+        <div class="container">
+            <h2 class="section-title">Tu Transformación Te Está Esperando</h2>
+            <div class="price-card">
+                <div class="price">€13,90</div>
+                <p class="price-description">Pago único - Acceso inmediato y de por vida</p>
+                
+                <div class="guarantee">
+                    <div class="guarantee-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Garantía de 7 Días</h4>
+                    <p>Si no estás completamente satisfecha, te devolvemos el 100% de tu dinero sin preguntas.</p>
+                </div>
+                
+                <a href="https://pay.hotmart.com/A97648113X?off=5t3hrq3l&checkoutMode=10" class="cta-primary">
+                    <i class="fas fa-shopping-cart"></i> Comprar Ahora - €13,90
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span><i class="fas fa-question-circle"></i> ¿Qué tipo de producto es Adiós Kilos?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    Adiós Kilos es un producto digital (e-books) que incluye guías, planes de alimentación y recetas en formato PDF. Lo recibes inmediatamente por email después de la compra.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span><i class="fas fa-download"></i> ¿Cómo accedo al contenido después de comprar?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    Inmediatamente después del pago, recibirás un email con los enlaces de descarga. Podrás acceder desde cualquier dispositivo.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span><i class="fas fa-clock"></i> ¿Cuánto tiempo tengo acceso al material?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    El acceso es de por vida. Una vez que compres, el contenido es tuyo para sempre.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span><i class="fas fa-euro-sign"></i> ¿Necesito comprar alimentos especiales o caros?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    No. El método está diseñado para usar ingredientes económicos que ya tienes en casa o que puedes encontrar en cualquier supermercado.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span><i class="fas fa-heart"></i> ¿Es seguro para personas con ansiedad?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    Sí, el método incluye estrategias específicas para manejar la ansiedad alimentaria de forma saludable.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span><i class="fas fa-shield-alt"></i> ¿Qué pasa si no me funciona?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    Tienes 7 días de garantía total. Si no estás satisfecha, te devolvemos el 100% de tu dinero.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span><i class="fas fa-mobile-alt"></i> ¿Puedo usar el método en mi móvil?</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    Absolutamente. Los archivos PDF se pueden leer en cualquier dispositivo: móvil, tablet, ordenador.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section final-cta">
+        <div class="container">
+            <h2 class="section-title">No Esperes Más - Tu Momento Es Ahora</h2>
+            <p>Miles de mujeres ya han transformado sus vidas con Adiós Kilos. Tú puedes ser la siguiente. Da el primer paso hacia la mujer que siempre has querido ser.</p>
+            <a href="https://pay.hotmart.com/A97648113X?off=5t3hrq3l&checkoutMode=10" class="cta-secondary">
+                <i class="fas fa-rocket"></i> Acepto el Reto y Voy a Lograrlo
+            </a>
+            <div class="final-details">
+                ✓ Acceso inmediato ✓ Garantía de 7 días ✓ Solo €13,90
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const icon = element.querySelector('.fa-chevron-down');
+            
+            document.querySelectorAll('.faq-answer').forEach(faq => {
+                if (faq !== answer) {
+                    faq.classList.remove('active');
+                }
+            });
+            
+            document.querySelectorAll('.faq-question').forEach(question => {
+                if (question !== element) {
+                    question.classList.remove('active');
+                }
+            });
+            
+            answer.classList.toggle('active');
+            element.classList.toggle('active');
+        }
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.problem-card, .benefit-card, .feature-card').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
